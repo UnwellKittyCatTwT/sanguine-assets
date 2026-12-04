@@ -1,0 +1,92 @@
+{
+  "tracks": [
+    {
+      "Name": "Cry For Me",
+      "Path": "assets/audio/cry_for_me.mp3"
+    },
+    {
+      "Name": "GGEZ",
+      "Path": "assets/audio/ggez.mp3"
+    },
+    {
+      "Name": "It's Not Like I Like You!!",
+      "Path": "assets/audio/its_not_like_i_like_you.mp3"
+    }
+  ],
+  "backgrounds": [
+    {
+      "Name": "Sanguine 01",
+      "Path": "assets/backgrounds/bg_01.jpg"
+    },
+    {
+      "Name": "Sanguine 02",
+      "Path": "assets/backgrounds/bg_02.jpg"
+    },
+    {
+      "Name": "Sanguine 03",
+      "Path": "assets/backgrounds/bg_03.jpg"
+    },
+    {
+      "Name": "Sanguine 04",
+      "Path": "assets/backgrounds/bg_04.png"
+    }
+  ],
+  "cute": [
+    {
+      "Name": "Cute 01",
+      "Path": "assets/cute/cute_01.png"
+    },
+    {
+      "Name": "Cute 02",
+      "Path": "assets/cute/cute_02.png"
+    },
+    {
+      "Name": "Cute 03",
+      "Path": "assets/cute/cute_03.png"
+    },
+    {
+      "Name": "Cute 04",
+      "Path": "assets/cute/cute_04.png"
+    },
+    {
+      "Name": "Cute 05",
+      "Path": "assets/cute/cute_05.png"
+    },
+    {
+      "Name": "Cute 06",
+      "Path": "assets/cute/cute_06.png"
+    },
+    {
+      "Name": "Cute 07",
+      "Path": "assets/cute/cute_07.png"
+    },
+    {
+      "Name": "Cute 08",
+      "Path": "assets/cute/cute_08.png"
+    },
+    {
+      "Name": "Cute 09",
+      "Path": "assets/cute/cute_09.png"
+    },
+    {
+      "Name": "Cute 10",
+      "Path": "assets/cute/cute_10.png"
+    },
+    {
+      "Name": "Cute 11",
+      "Path": "assets/cute/cute_11.png"
+    },
+    {
+      "Name": "Cute 12",
+      "Path": "assets/cute/cute_12.png"
+    },
+    {
+      "Name": "Cute 13",
+      "Path": "assets/cute/cute_13.jpg"
+    },
+    {
+      "Name": "Cute 14",
+      "Path": "assets/cute/cute_14.jpg"
+    }
+  ]
+}
